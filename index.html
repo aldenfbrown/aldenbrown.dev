@@ -1,0 +1,436 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="theme-color" content="#111c31" />
+    <meta
+      name="description"
+      content="Alden Brown is a lead front-end engineer in Portland, Oregon, specializing in React, design systems, and accessible web and mobile applications."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Alden Brown — Lead Front-End Engineer" />
+    <meta
+      property="og:description"
+      content="Professional experience and selected web projects from Alden Brown, a front-end engineer in Portland, Oregon."
+    />
+    <link rel="icon" type="image/svg+xml" href="/mark.svg" />
+    <link rel="stylesheet" href="/src/portfolio.css" />
+    <title>Alden Brown — Lead Front-End Engineer</title>
+    <script type="module" src="/src/main.js"></script>
+  </head>
+  <body id="top">
+    <svg
+      class="icon-library"
+      xmlns="http://www.w3.org/2000/svg"
+      aria-hidden="true"
+    >
+      <symbol id="icon-up-right" viewBox="0 0 24 24">
+        <path d="M6 18 18 6M8 6h10v10" />
+      </symbol>
+      <symbol id="icon-down" viewBox="0 0 24 24">
+        <path d="M12 5v14m-6-6 6 6 6-6" />
+      </symbol>
+      <symbol id="icon-up" viewBox="0 0 24 24">
+        <path d="M12 19V5m-6 6 6-6 6 6" />
+      </symbol>
+      <symbol id="icon-close" viewBox="0 0 24 24">
+        <path d="m6 6 12 12M18 6 6 18" />
+      </symbol>
+      <symbol id="icon-menu" viewBox="0 0 24 24">
+        <path d="M4 8h16M4 16h16" />
+      </symbol>
+      <symbol id="icon-github" viewBox="0 0 24 24">
+        <path
+          fill="currentColor"
+          stroke="none"
+          d="M12 .9a11.2 11.2 0 0 0-3.54 21.83c.56.1.76-.24.76-.54v-2.08c-3.12.68-3.78-1.33-3.78-1.33-.5-1.3-1.25-1.65-1.25-1.65-1.02-.7.08-.68.08-.68 1.12.08 1.72 1.15 1.72 1.15 1 1.72 2.64 1.22 3.28.94.1-.73.39-1.22.71-1.5-2.49-.29-5.1-1.25-5.1-5.55 0-1.22.43-2.22 1.15-3-.12-.29-.5-1.43.1-2.97 0 0 .94-.3 3.08 1.15a10.73 10.73 0 0 1 5.6 0c2.14-1.45 3.07-1.15 3.07-1.15.61 1.54.23 2.68.11 2.97.72.78 1.15 1.78 1.15 3 0 4.31-2.62 5.26-5.12 5.54.4.35.76 1.03.76 2.08v3.08c0 .3.2.65.77.54A11.2 11.2 0 0 0 12 .9Z"
+        />
+      </symbol>
+    </svg>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <div class="shell header-layout">
+        <a class="brand" href="#top">
+          <img src="/mark.svg" width="32" height="32" alt="" />
+          <span>Alden Brown <small>Portfolio</small></span>
+        </a>
+        <button
+          class="menu-toggle icon-button"
+          type="button"
+          aria-controls="primary-nav"
+          aria-expanded="false"
+          aria-label="Open menu"
+          hidden
+        >
+          <svg class="icon" aria-hidden="true"><use href="#icon-menu" /></svg>
+        </button>
+        <nav id="primary-nav" class="primary-nav" aria-label="Main navigation">
+          <a href="#work">Work</a>
+          <a href="#experience">Experience</a>
+          <a href="#about">About</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main" tabindex="-1">
+      <section class="hero-section" aria-labelledby="hero-title">
+        <div class="hero shell">
+          <div class="hero-copy">
+            <p class="eyebrow hero-label">
+              <span class="signal" aria-hidden="true"></span> PORTLAND, OREGON
+            </p>
+            <h1 id="hero-title">Alden<br />Brown<span>.</span></h1>
+            <div class="hero-intro">
+              <p class="hero-statement">Lead Front-End Engineer</p>
+              <p>
+                I build responsive, accessible web and mobile apps and lead
+                teams that turn designs into reusable components.
+              </p>
+              <div class="hero-actions">
+                <a class="button button-primary" href="#work"
+                  >Explore my work
+                  <svg class="icon" aria-hidden="true">
+                    <use href="#icon-down" /></svg
+                ></a>
+                <a class="button button-outline" href="#experience"
+                  >Experience</a
+                >
+              </div>
+            </div>
+          </div>
+          <div class="portrait-layout">
+            <figure class="hero-portrait">
+              <img
+                src="/hero-portrait-480.webp"
+                srcset="
+                  /hero-portrait-480.webp 480w,
+                  /hero-portrait-960.webp 960w
+                "
+                sizes="(max-width: 760px) calc(100vw - 72px), (max-width: 1040px) 40vw, 408px"
+                width="960"
+                height="960"
+                fetchpriority="high"
+                alt="Two people smiling side by side, one wearing a green cap."
+              />
+              <figcaption class="eyebrow">
+                <span>FIG. 01</span><span>PORTFOLIO PORTRAIT</span>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section
+        id="work"
+        class="work-section shell"
+        aria-labelledby="work-title"
+        tabindex="-1"
+      >
+        <div class="section-header">
+          <div>
+            <p class="eyebrow section-label"><span>01</span> / SIDE PROJECTS</p>
+            <h2 id="work-title">Selected work<span>.</span></h2>
+          </div>
+          <p class="section-note">
+            Four things to try: speak Spanish, mix records, line up a shot, or
+            beat your arcade high score.
+          </p>
+        </div>
+        <div class="project-grid">
+          <article class="project-card spanish-card">
+            <div class="project-art">
+              <span class="project-number" aria-hidden="true">01 / 04</span>
+              <img
+                src="/projects/espanol-faster.svg"
+                width="600"
+                height="320"
+                alt=""
+              />
+            </div>
+            <div class="project-body">
+              <p class="project-kind">LANGUAGE LEARNING</p>
+              <h3>
+                <a href="https://espanolfaster.online/"
+                  >Español / Faster
+                  <span class="card-arrow"
+                    ><svg class="icon" aria-hidden="true">
+                      <use href="#icon-up-right" /></svg></span
+                ></a>
+              </h3>
+              <p class="project-description">
+                Five habits for learning Spanish, with tap-to-reveal flashcards,
+                spoken examples, and a daily practice checklist.
+              </p>
+              <p class="project-domain">espanolfaster.online</p>
+            </div>
+          </article>
+          <article class="project-card wax-card">
+            <div class="project-art">
+              <span class="project-number" aria-hidden="true">02 / 04</span>
+              <img
+                src="/projects/wax-sync.svg"
+                width="600"
+                height="320"
+                alt=""
+              />
+            </div>
+            <div class="project-body">
+              <p class="project-kind">AUDIO SIMULATOR</p>
+              <h3>
+                <a href="https://wax-sync.app/"
+                  >Wax / Sync
+                  <span class="card-arrow"
+                    ><svg class="icon" aria-hidden="true">
+                      <use href="#icon-up-right" /></svg></span
+                ></a>
+              </h3>
+              <p class="project-description">
+                A browser-based trainer for beatmatching by ear, with two decks,
+                pitch controls, waveforms, EQ, and a crossfader.
+              </p>
+              <p class="project-domain">wax-sync.app</p>
+            </div>
+          </article>
+          <article class="project-card caromz-card">
+            <div class="project-art">
+              <span class="project-number" aria-hidden="true">03 / 04</span>
+              <img
+                src="/projects/caromz.svg"
+                width="600"
+                height="320"
+                alt=""
+                loading="lazy"
+              />
+            </div>
+            <div class="project-body">
+              <p class="project-kind">BILLIARDS VISUALIZER</p>
+              <h3>
+                <a href="https://caromz.com/"
+                  >Caromz
+                  <span class="card-arrow"
+                    ><svg class="icon" aria-hidden="true">
+                      <use href="#icon-up-right" /></svg></span
+                ></a>
+              </h3>
+              <p class="project-description">
+                A movable shot simulator and ghost-ball aiming guide for
+                building an eye for billiards cut angles.
+              </p>
+              <p class="project-domain">caromz.com</p>
+            </div>
+          </article>
+          <article class="project-card skate-card">
+            <div class="project-art">
+              <span class="project-number" aria-hidden="true">04 / 04</span>
+              <img
+                src="/projects/720-degrees.svg"
+                width="600"
+                height="320"
+                alt=""
+                loading="lazy"
+              />
+            </div>
+            <div class="project-body">
+              <p class="project-kind">ARCADE STRATEGY GUIDE</p>
+              <h3>
+                <a href="https://720degrees.win/"
+                  >720°
+                  <span class="card-arrow"
+                    ><svg class="icon" aria-hidden="true">
+                      <use href="#icon-up-right" /></svg></span
+                ></a>
+              </h3>
+              <p class="project-description">
+                A strategy guide for Atari’s 1986 skateboarding arcade game,
+                with drills for all four events and a local progress tracker.
+              </p>
+              <p class="project-domain">720degrees.win</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section
+        id="experience"
+        class="experience-section"
+        aria-labelledby="experience-title"
+        tabindex="-1"
+      >
+        <div class="experience-layout shell">
+          <div class="experience-heading">
+            <p class="eyebrow section-label"><span>02</span> / CAREER</p>
+            <h2 id="experience-title">Experience<span>.</span></h2>
+            <p>Building products, design systems, and front-end teams.</p>
+          </div>
+          <ol class="experience-list" role="list">
+            <li class="experience-entry">
+              <p class="eyebrow experience-date">
+                <time datetime="2025-04">Apr 2025</time> –
+                <time datetime="2025-10">Oct 2025</time>
+              </p>
+              <h3>Zacks Intelligence AI</h3>
+              <p class="experience-role">Lead Front-End Engineer · Contract</p>
+              <p>
+                Led the front-end team in turning an AI financial research
+                prototype into a production app. Shipped a mobile-first homepage
+                in the first 30 days, built a Stripe subscription flow, and
+                improved accessibility across components.
+              </p>
+            </li>
+            <li class="experience-entry">
+              <p class="eyebrow experience-date">
+                <time datetime="2021-08">Aug 2021</time> –
+                <time datetime="2024-12">Dec 2024</time>
+              </p>
+              <h3>Kinship</h3>
+              <p class="experience-role">Senior Front-End Engineer</p>
+              <p>
+                Built veterinarian search in React Native, helping Kinship reach
+                1,000 paid subscribers two months early. Led three developers in
+                rolling out a shared design system one sprint ahead of schedule.
+              </p>
+            </li>
+            <li class="experience-entry">
+              <p class="eyebrow experience-date">
+                <time datetime="2019-08">Aug 2019</time> –
+                <time datetime="2021-08">Aug 2021</time>
+              </p>
+              <h3>Cirium</h3>
+              <p class="experience-role">Software Engineer IV</p>
+              <p>
+                Built and documented a reusable React component library in
+                Storybook. Developed enterprise dashboards and data
+                visualizations with TypeScript, Recharts, and Leaflet.
+              </p>
+            </li>
+            <li class="experience-entry">
+              <p class="eyebrow experience-date">
+                <time datetime="2013-08">Aug 2013</time> –
+                <time datetime="2019-07">Jul 2019</time>
+              </p>
+              <h3>Modop</h3>
+              <p class="experience-role">Senior Front-End Developer</p>
+              <p>
+                Led front-end development for high-traffic sites and
+                applications, coordinated distributed engineering teams, and
+                built responsive interfaces with React, GraphQL, and Adobe
+                Experience Manager.
+              </p>
+            </li>
+            <li class="experience-entry">
+              <p class="eyebrow experience-date">Earlier experience</p>
+              <h3>Nike</h3>
+              <p class="experience-role">Senior User Interface Engineer</p>
+              <p>
+                Built reusable templates and modules for Nike’s Adobe CQ5/AEM
+                platform and developed front-end features for Nike.com.
+              </p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section
+        id="about"
+        class="about-section shell"
+        aria-labelledby="about-title"
+        tabindex="-1"
+      >
+        <div>
+          <p class="eyebrow section-label"><span>03</span> / ABOUT</p>
+          <h2 id="about-title">A little about me<span>.</span></h2>
+          <div class="about-copy">
+            <p>
+              I’m a front-end engineer based in Portland, Oregon. I work with
+              product, design, and engineering teams to build interfaces that
+              are easy to use, test, and maintain.
+            </p>
+            <p>
+              Outside of client and product work, I build small sites that give
+              people something to try: a Spanish phrase to say, two records to
+              line up, or a billiards shot to aim.
+            </p>
+          </div>
+        </div>
+        <div class="profile-details">
+          <div class="profile-block">
+            <h3 class="eyebrow">Core skills</h3>
+            <ul class="skill-list">
+              <li>React</li>
+              <li>React Native</li>
+              <li>TypeScript</li>
+              <li>Next.js</li>
+              <li>Design systems</li>
+              <li>WCAG accessibility</li>
+              <li>Storybook</li>
+              <li>Jest</li>
+            </ul>
+          </div>
+          <div class="profile-block">
+            <h3 class="eyebrow">Education</h3>
+            <p>B.S. in Computer Information Technology</p>
+            <p class="profile-detail">University of Central Florida</p>
+          </div>
+          <div class="profile-block">
+            <h3 class="eyebrow">Training</h3>
+            <p>Security Awareness Training and SOC 2 Compliance</p>
+            <p class="profile-detail">Huntress</p>
+          </div>
+        </div>
+      </section>
+
+      <section
+        id="contact"
+        class="contact-section shell"
+        aria-labelledby="contact-title"
+        tabindex="-1"
+      >
+        <div class="contact-panel">
+          <div>
+            <p class="eyebrow section-label"><span>04</span> / CONTACT</p>
+            <h2 id="contact-title">Let’s connect<span>.</span></h2>
+            <p>
+              Reach out on LinkedIn to talk about a project or a front-end role.
+            </p>
+          </div>
+          <div class="contact-actions">
+            <a
+              class="button button-primary"
+              href="https://www.linkedin.com/in/aldenbrown"
+              >LinkedIn
+              <svg class="icon" aria-hidden="true">
+                <use href="#icon-up-right" /></svg
+            ></a>
+            <a
+              class="button button-outline"
+              href="https://github.com/aldenbrown"
+              ><svg class="icon" aria-hidden="true">
+                <use href="#icon-github" />
+              </svg>
+              GitHub</a
+            >
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="shell footer-layout">
+        <a class="brand" href="#top"
+          ><img src="/mark.svg" width="28" height="28" alt="" /><span
+            >Alden Brown</span
+          ></a
+        >
+        <span class="footer-note">ALDENBROWN.DEV</span>
+        <a class="back-to-top" href="#top"
+          >Back to top
+          <svg class="icon" aria-hidden="true"><use href="#icon-up" /></svg
+        ></a>
+      </div>
+    </footer>
+  </body>
+</html>

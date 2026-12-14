@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="320" viewBox="0 0 600 320" fill="none">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="320" gradientUnits="userSpaceOnUse"><stop stop-color="#292680"/><stop offset="1" stop-color="#485fbe"/></linearGradient>
+    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><path d="M0 0h4" stroke="#181834" stroke-opacity=".27"/></pattern>
+    <clipPath id="frame"><rect x="82" y="46" width="436" height="228" rx="14"/></clipPath>
+  </defs>
+  <path d="M0 0h600v320H0z" fill="#222b78"/>
+  <path d="M0 0h600v320H0z" fill="url(#scan)"/>
+  <rect x="82" y="46" width="436" height="228" rx="14" fill="#0b123a" transform="translate(6 7)"/>
+  <g clip-path="url(#frame)">
+    <path d="M82 46h436v228H82z" fill="url(#sky)"/>
+    <circle cx="394" cy="147" r="79" fill="#e69fc3"/>
+    <path d="M315 140h158m-156 10h154m-148 12h141m-134 15h127m-117 18h108" stroke="#534798" stroke-width="3"/>
+    <path d="M82 214h31v-22h20v-30h17v26h24v-17h24v41h22v-19h15v-22h20v45h14v-23h28v14h31v-24h19v33h17v-49h14v-15h14v15h13v38h17v-29h29v28h22v-41h17v-14h14v14h14v51h38v58H82z" fill="#201e62"/>
+    <path d="m82 253 138-29h161l137 29m-397 21 135-50m-72 50 91-50m65 50-37-50m108 50-82-50m160 50-137-50m-270 16h436m-436 17h436" stroke="#86a4ff" stroke-opacity=".43"/>
+    <path d="M82 46h436v228H82z" fill="url(#scan)"/>
+    <text x="115" y="87" fill="#e8edff" font-size="12" font-family="monospace" letter-spacing="3">SKATE CITY / 1986</text>
+    <text x="112" y="194" fill="#de77a9" font-size="109" font-family="Arial, sans-serif" font-weight="900" font-style="italic" letter-spacing="-8" transform="translate(4 5)">720°</text>
+    <text x="112" y="194" fill="#f3f17e" font-size="109" font-family="Arial, sans-serif" font-weight="900" font-style="italic" letter-spacing="-8">720°</text>
+    <path d="M459 85h4v11h10v4h-10v11h-4v-11h-11v-4h11z" fill="#f5f2a2"/>
+    <path d="M464 219h18m-14-6h10m-13 12h25" stroke="#f3f17e" stroke-width="2"/>
+  </g>
+  <rect x="82" y="46" width="436" height="228" rx="14" stroke="#8c9ffd"/>
+  <path d="M59 63V40h24m434 240h24v-24" stroke="#8c9ffd" stroke-opacity=".7"/>
+</svg>

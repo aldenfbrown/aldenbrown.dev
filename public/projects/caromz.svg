@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="320" viewBox="0 0 600 320" fill="none">
+  <defs>
+    <pattern id="felt" width="8" height="8" patternUnits="userSpaceOnUse"><path d="M0 4h8M4 0v8" stroke="#bae2a8" stroke-opacity=".07"/></pattern>
+    <radialGradient id="table"><stop stop-color="#33805a"/><stop offset="1" stop-color="#236441"/></radialGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0l10 5-10 5z" fill="#e1ed99"/></marker>
+  </defs>
+  <path d="M0 0h600v320H0z" fill="#174536"/>
+  <path d="M0 0h600v320H0z" fill="url(#felt)"/>
+  <rect x="68" y="58" width="464" height="213" rx="28" fill="#0f2c23" transform="translate(5 8)"/>
+  <rect x="68" y="58" width="464" height="213" rx="28" fill="#2c251d" stroke="#bc9b61"/>
+  <rect x="82" y="72" width="436" height="185" rx="20" fill="#48805b" stroke="#746841"/>
+  <rect x="94" y="84" width="412" height="161" rx="12" fill="url(#table)"/>
+  <rect x="94" y="84" width="412" height="161" rx="12" fill="url(#felt)"/>
+  <g fill="#121c16">
+    <circle cx="95" cy="85" r="13"/><circle cx="300" cy="77" r="12"/><circle cx="505" cy="85" r="13"/><circle cx="95" cy="244" r="13"/><circle cx="300" cy="252" r="12"/><circle cx="505" cy="244" r="13"/>
+  </g>
+  <path d="m172 208 150-39m23-12 139-64" stroke="#e1ed99" stroke-width="2" stroke-dasharray="6 6" marker-end="url(#arrow)"/>
+  <path d="m170 208 176-45" stroke="#f4f2dc" stroke-opacity=".3" stroke-width="1"/>
+  <path d="M227 153v12m-6-6h12m181 53v12m-6-6h12" stroke="#9cd0a6" stroke-opacity=".64"/>
+  <circle cx="170" cy="208" r="13" fill="#132f22" transform="translate(2 3)"/>
+  <circle cx="170" cy="208" r="13" fill="#fff5d8" stroke="#e8e4bd"/>
+  <circle cx="345" cy="162" r="13" fill="#e4b54e" stroke="#f5dc8c"/>
+  <circle cx="322" cy="173" r="13" stroke="#f1f1b3" stroke-width="1.8" stroke-dasharray="4 3"/>
+  <path d="m322 190-10 21h-29" stroke="#c5e0bb"/>
+  <text x="202" y="215" fill="#e0e9c4" font-size="9" font-family="monospace" letter-spacing="1">GHOST BALL</text>
+  <text x="300" y="296" fill="#c6d6ad" font-size="11" font-family="monospace" text-anchor="middle" letter-spacing="3">CAROMZ / SHOT STUDY</text>
+</svg>
