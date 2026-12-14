@@ -108,7 +108,6 @@ button {
 }
 .eyebrow {
   font: 500 11px/1.5 var(--mono);
-  letter-spacing: 0.12em;
 }
 
 .site-header {
