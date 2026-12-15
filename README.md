@@ -1,6 +1,6 @@
 # aldenbrown.dev
 
-Alden Brown’s front-end engineering portfolio, with a career summary and four side projects: [Español / Faster](https://espanolfaster.online/), [Wax / Sync](https://wax-sync.app/), [Caromz](https://caromz.com/), and [720°](https://720degrees.win/). It uses HTML, CSS, JavaScript, and Vite.
+Alden Brown’s front-end engineering portfolio, with a career summary and other projects: [Español / Faster](https://espanolfaster.online/), [Wax / Sync](https://wax-sync.app/), [Caromz](https://caromz.com/), and [720°](https://720degrees.win/). It uses HTML, CSS, JavaScript, and Vite.
 
 ## Run locally
 
