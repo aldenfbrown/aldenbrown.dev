@@ -1,0 +1,61 @@
+.about-section {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 0.85fr);
+  gap: 48px;
+  padding-block: 66px;
+}
+.about-copy {
+  max-width: 480px;
+  margin-top: 20px;
+  color: var(--muted);
+}
+.about-copy p + p {
+  margin-top: 12px;
+}
+.profile-details {
+  align-self: start;
+  border: 1px solid var(--line);
+  border-top: 3px solid var(--accent);
+  padding: 0 20px;
+  background: var(--panel);
+}
+.profile-block {
+  padding-block: 16px;
+}
+.profile-block + .profile-block {
+  border-top: 1px solid var(--line);
+}
+.profile-block h3 {
+  margin-bottom: 7px;
+  color: var(--accent-warm);
+  text-transform: uppercase;
+}
+.profile-block p {
+  font-size: 14px;
+}
+.profile-block .profile-detail {
+  color: var(--muted);
+  font-size: 13px;
+}
+.skill-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.skill-list li {
+  border: 1px solid var(--line);
+  background: var(--soft);
+  padding: 3px 9px;
+  font-size: 12px;
+}
+
+@media (max-width: 760px) {
+  .about-section {
+    padding-block: 43px;
+    grid-template-columns: 1fr;
+    gap: 23px;
+  }
+}

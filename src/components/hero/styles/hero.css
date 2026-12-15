@@ -1,0 +1,170 @@
+.hero-section {
+  --hero-shade: linear-gradient(
+    90deg,
+    #0c1527db,
+    #0c1527a6 33%,
+    #0c15274d 59%,
+    #0c152710 85%
+  );
+  overflow: clip;
+  background:
+    var(--hero-shade),
+    url("/hero-crater-lake.webp") center / cover no-repeat var(--dark);
+  color: var(--ink);
+}
+.hero {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1.12fr) minmax(0, 0.88fr);
+  gap: 36px;
+  align-items: center;
+  padding-block: 52px 63px;
+}
+.hero-label {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin-bottom: 24px;
+  color: var(--sky);
+}
+.signal {
+  display: inline-block;
+  flex: none;
+  width: 7px;
+  height: 7px;
+  background: currentColor;
+  transform: rotate(45deg);
+}
+.hero h1 {
+  width: fit-content;
+  font-size: clamp(86px, 10.2vw, 147px);
+  font-weight: 700;
+  line-height: 0.82;
+  letter-spacing: -0.078em;
+}
+.hero h1 span,
+.hero-statement {
+  color: var(--accent-warm);
+}
+.hero-intro {
+  max-width: 410px;
+  margin-top: 24px;
+}
+.hero-statement {
+  font: 650 clamp(24px, 2.3vw, 31px)/1.08 var(--display);
+  letter-spacing: -0.04em;
+}
+.hero-intro > p + p {
+  margin-top: 9px;
+  color: var(--on-dark-muted);
+  font-size: 15px;
+}
+.hero-section :focus-visible {
+  outline-color: var(--sky);
+}
+.portrait-layout {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  place-items: center;
+  padding: 22px 10px;
+}
+.portrait-layout::before {
+  --dot-bleed: clamp(24px, 5vw, 44px);
+  position: absolute;
+  z-index: -1;
+  inset-block: calc(-1 * var(--dot-bleed));
+  left: 50%;
+  width: min(calc(100% + 2 * var(--dot-bleed)), 520px);
+  transform: translateX(-50%);
+  background: radial-gradient(circle, #b6d3ff4d 1px, transparent 2.4px) 0 0 /
+    15px 15px;
+  mask-image: radial-gradient(
+    ellipse at center,
+    #00000080 90%,
+    transparent 100%
+  );
+  content: "";
+}
+.portrait-layout::after {
+  position: absolute;
+  z-index: -1;
+  width: min(100% - 44px, 428px);
+  aspect-ratio: 0.95;
+  border: 1px solid #8eafe0;
+  transform: rotate(5deg);
+  content: "";
+}
+.hero-portrait {
+  position: relative;
+  width: min(100% - 24px, 428px);
+  padding: 10px 10px 0;
+  background: var(--print);
+  color: var(--dark);
+  box-shadow: 12px 12px 0 #0a162d;
+  transform: rotate(-3deg);
+}
+.hero-portrait img {
+  width: 100%;
+  height: auto;
+}
+.hero-portrait figcaption {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 11px 2px;
+  font-size: 9px;
+}
+.hero-portrait figcaption span:last-child {
+  text-align: right;
+}
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.hero-actions {
+  margin-top: 21px;
+}
+
+@media (max-width: 1040px) {
+  .hero {
+    gap: 24px;
+    padding-block: 40px 49px;
+  }
+}
+
+@media (max-width: 760px) {
+  .hero-section {
+    --hero-shade: linear-gradient(
+      180deg,
+      #0c1527db,
+      #0c1527ab 56%,
+      #0c152710 80%
+    );
+  }
+  .hero {
+    grid-template-columns: 1fr;
+    gap: 25px;
+    padding-block: 37px 38px;
+  }
+  .hero h1 {
+    font-size: clamp(73px, 16.8vw, 115px);
+  }
+  .hero-intro {
+    margin-top: 21px;
+  }
+  .hero-label {
+    margin-bottom: 18px;
+  }
+  .portrait-layout {
+    padding: 14px 0 9px;
+  }
+  .portrait-layout::after {
+    width: min(100% - 32px, 414px);
+    transform: rotate(4deg);
+  }
+  .hero-portrait {
+    width: min(100% - 32px, 414px);
+  }
+}
