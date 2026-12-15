@@ -11,7 +11,7 @@ npm ci
 npm run dev
 ```
 
-`npm test` checks the project links and artwork references. `npm run build` writes the production site to `dist/`. Run `npm run preview:cloudflare` to serve that build through Wrangler locally, or `npm run deploy:check` to validate the deployment without publishing.
+`npm test` builds the page in memory and checks the assembled sections, navigation, project links, and images. `npm run build` writes the production site to `dist/`. Run `npm run preview:cloudflare` to serve that build through Wrangler locally, or `npm run deploy:check` to validate the deployment without publishing.
 
 ## Deploy to Cloudflare Workers
 
@@ -26,8 +26,9 @@ For automatic deployments, connect this repo in Cloudflare under **Workers & Pag
 
 ## Edit the portfolio
 
-- `index.html` holds the site copy, links, project cards, and professional experience.
-- `src/portfolio.css` controls the design and responsive layout.
+- `index.html` holds the page shell and the order of its components. Vite expands the `<!-- component: name -->` placeholders into static HTML in development and production.
+- `src/components/` has folders for the header, hero, work, experience, about, contact, and footer. Each contains the section markup and a `styles/` subfolder for its responsive CSS. The header also owns the mobile menu script.
+- `src/portfolio.css` imports the component styles and holds shared rules, theme colors, and typography.
 - `public/hero-portrait-*.webp` contains the 480px and 960px hero photo variants.
 - `public/projects/` contains the original SVG cover art for the four projects.
 - `public/health.json` is a static endpoint for checking whether the deployed assets respond.
