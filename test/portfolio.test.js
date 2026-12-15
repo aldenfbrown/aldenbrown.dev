@@ -1,8 +1,17 @@
 import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
 import { test } from "node:test";
+import { fileURLToPath } from "node:url";
+import { build } from "vite";
 
-const page = await readFile(new URL("../index.html", import.meta.url), "utf8");
+const { output } = await build({
+  root: fileURLToPath(new URL("../", import.meta.url)),
+  logLevel: "silent",
+  build: { write: false },
+});
+const page = output.find((file) => file.fileName === "index.html")?.source;
+assert.equal(typeof page, "string", "The production build includes index.html");
+
 const cards = [
   ...page.matchAll(
     /<article class="project-card [^"]+">([\s\S]*?)<\/article>/g,
@@ -14,6 +23,33 @@ const projects = new Map([
   ["https://caromz.com/", "caromz.svg"],
   ["https://720degrees.win/", "720-degrees.svg"],
 ]);
+
+test("the production page includes all components and their CSS", () => {
+  const sections = [
+    "site-header",
+    "hero-section",
+    "work-section",
+    "experience-section",
+    "about-section",
+    "contact-section",
+    "site-footer",
+  ];
+  assert.deepEqual(
+    Array.from(
+      page.matchAll(/<(?:header|section|footer)\b[^>]*\bclass="([\w-]+)/g),
+      ([, name]) => name,
+    ),
+    sections,
+  );
+  assert.doesNotMatch(page, /<!-- component:/);
+
+  const css = output.find((file) => file.fileName.endsWith(".css"));
+  assert.ok(css);
+  assert.ok(page.includes(`href="/${css.fileName}"`));
+  for (const section of sections) {
+    assert.ok(css.source.includes(`.${section}`), `Missing CSS for ${section}`);
+  }
+});
 
 test("all four live sites have distinct project cards and local cover art", async () => {
   const links = [];

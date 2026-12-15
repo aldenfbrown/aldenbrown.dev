@@ -1,0 +1,52 @@
+.contact-section {
+  padding-bottom: 55px;
+}
+.contact-panel {
+  position: relative;
+  isolation: isolate;
+  overflow: clip;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+  padding: clamp(26px, 5vw, 64px);
+  border: 1px solid var(--line);
+  background: var(--dark);
+  color: var(--ink);
+}
+.contact-panel::after {
+  position: absolute;
+  z-index: -1;
+  inset: -50% -18% -90% 50%;
+  transform: rotate(-22deg);
+  background: repeating-radial-gradient(
+    ellipse at center,
+    #b6d3ff4d 0 1px,
+    transparent 1px 18px
+  );
+  mask-image: radial-gradient(ellipse at center, #000 18%, transparent 60%);
+  content: "";
+}
+.contact-panel h2 + p {
+  margin-top: 14px;
+  color: var(--on-dark-muted);
+}
+.contact-panel :focus-visible {
+  outline-color: var(--sky);
+}
+.contact-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  flex: none;
+}
+
+@media (max-width: 760px) {
+  .contact-section {
+    padding-bottom: 34px;
+  }
+  .contact-panel {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
