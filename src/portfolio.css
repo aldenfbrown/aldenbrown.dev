@@ -177,8 +177,17 @@ button {
 }
 
 .hero-section {
+  --hero-shade: linear-gradient(
+    90deg,
+    #0c1527db,
+    #0c1527a6 33%,
+    #0c15274d 59%,
+    #0c152710 85%
+  );
   overflow: clip;
-  background: var(--dark);
+  background:
+    var(--hero-shade),
+    url("/hero-crater-lake.webp") center / cover no-repeat var(--dark);
   color: var(--ink);
 }
 .hero {
@@ -251,9 +260,9 @@ h2 span,
   left: 50%;
   width: min(calc(100% + 2 * var(--dot-bleed)), 520px);
   transform: translateX(-50%);
-  background: radial-gradient(circle, #b6d3ff4d 1px, transparent 1.4px) 0 0 /
+  background: radial-gradient(circle, #b6d3ff4d 1px, transparent 2.4px) 0 0 /
     15px 15px;
-  mask-image: radial-gradient(ellipse at center, #000 55%, transparent 76%);
+  mask-image: radial-gradient(ellipse at center, #00000080 90%, transparent 100%);
   content: "";
 }
 .portrait-layout::after {
@@ -708,6 +717,14 @@ h2 {
   }
   .primary-nav[data-collapsed="true"] {
     display: none;
+  }
+  .hero-section {
+    --hero-shade: linear-gradient(
+      180deg,
+      #0c1527db,
+      #0c1527ab 56%,
+      #0c152710 80%
+    );
   }
   .hero {
     grid-template-columns: 1fr;
