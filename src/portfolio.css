@@ -12,6 +12,10 @@
   --line: #344967;
   --line-strong: #4a638a;
   --accent: #a5c9ff;
+  --project-accent: #ff632e;
+  --accent-warm: #ff632e;
+  --accent-warm-text: #ff632e;
+  --accent-warm-hero: #ff632e;
   --dark: #142747;
   --sky: #b6d3ff;
   --on-dark-muted: #d3e0f6;
@@ -221,19 +225,21 @@ button {
   letter-spacing: -0.078em;
 }
 .hero h1 span,
-.hero-section .hero-statement {
-  color: var(--sky);
+.hero-statement {
+  color: var(--accent-warm-hero);
 }
-h2 span,
+h2 span {
+  color: var(--accent-warm);
+}
 .section-label span {
-  color: var(--accent);
+  color: var(--accent-warm-text);
 }
 .hero-intro {
   max-width: 410px;
   margin-top: 24px;
 }
 .hero-statement {
-  font: 650 clamp(23px, 2.3vw, 31px)/1.08 var(--display);
+  font: 650 clamp(24px, 2.3vw, 31px)/1.08 var(--display);
   letter-spacing: -0.04em;
 }
 .hero-intro > p + p {
@@ -398,19 +404,15 @@ h2 {
 }
 .spanish-card {
   --art-bg: #f6aa82;
-  --project-accent: #f7b596;
 }
 .wax-card {
   --art-bg: #29231f;
-  --project-accent: #eac39e;
 }
 .caromz-card {
   --art-bg: #174536;
-  --project-accent: #a4dbbe;
 }
 .skate-card {
   --art-bg: #253495;
-  --project-accent: #b8c2ff;
 }
 .project-art {
   position: relative;
@@ -442,9 +444,9 @@ h2 {
   padding: 17px 14px 14px;
 }
 .project-kind {
-  color: var(--project-accent);
   font: 500 10px/1.5 var(--mono);
   letter-spacing: 0.12em;
+  color: var(--project-accent);
 }
 .project-card h3 {
   margin-top: 5px;
@@ -496,8 +498,8 @@ h2 {
   margin-top: auto;
   padding-top: 9px;
   border-top: 1px dashed var(--line);
-  color: var(--project-accent);
   font: 500 11px/1.5 var(--mono);
+  color: var(--project-accent);
 }
 
 .experience-section {
@@ -554,7 +556,7 @@ h2 {
 }
 .experience-role {
   margin-top: 4px;
-  color: var(--accent);
+  color: var(--accent-warm-text);
   font-size: 13px;
   font-weight: 650;
 }
@@ -594,7 +596,7 @@ h2 {
 }
 .profile-block h3 {
   margin-bottom: 7px;
-  color: var(--accent);
+  color: var(--accent-warm);
   text-transform: uppercase;
 }
 .profile-block p {
@@ -646,10 +648,6 @@ h2 {
   );
   mask-image: radial-gradient(ellipse at center, #000 18%, transparent 60%);
   content: "";
-}
-.contact-panel .section-label span,
-.contact-panel h2 span {
-  color: var(--sky);
 }
 .contact-panel h2 + p {
   margin-top: 14px;
